@@ -1,0 +1,1 @@
+https://github.com/yone426/basuke.wiki.git
